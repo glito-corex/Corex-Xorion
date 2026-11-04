@@ -1,6 +1,6 @@
 {
   "name": "corex-xorion",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Corex-xorion",
   "main": "main.js",
   "author": "Corex Institut",
@@ -23,16 +23,17 @@
     "files": [
       "main.js",
       "index.js",
+      "preload.js",
       "ressources/**/*",
       "package.json"
     ],
     "win": {
       "target": "nsis",
-      "icon": "ressources/corex_aria.ico"
+      "icon": "ressources/corex-xorion.ico"
     },
     "nsis": {
-      "installerIcon": "ressources/corex_aria.ico",
-      "uninstallerIcon": "ressources/corex_aria.ico",
+      "installerIcon": "ressources/corex-xorion.ico",
+      "uninstallerIcon": "ressources/corex-xorion.ico",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "deleteAppDataOnUninstall": true
