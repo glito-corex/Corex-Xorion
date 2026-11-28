@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Corex xorion",
+  "version": "1.1.0",
+  "identifier": "com.corex.xorion",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "resources": {
+      "../ressources/disabled": "ressources/disabled",
+      "../ressources/corex-xorion.ico": "ressources/corex-xorion.ico"
+    },
+    "targets": ["nsis"],
+    "icon": ["../ressources/corex-xorion.ico"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}
