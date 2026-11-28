@@ -1,23 +1,80 @@
 # Corex-Xorion
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Desktop-lightgrey?style=flat-square)
+Corex-Xorion is a desktop application built with Tauri 2 and Rust. It provides a dedicated desktop environment for accessing the Corex-Xorion experience on Perchance.
 
-How to use Corex-Xorion Desktop
+## Features
 
-virus total analyse
-https://www.virustotal.com/gui/file/edf6dbbbc7ead5b5ebdc38c5a3646f80ef6a9fa46d8486f5b7fdfc5d05560cf9?nocache=1
+- Built with Tauri 2 and Rust.
+- Lightweight Windows desktop application.
+- Integrated Perchance interface.
+- Custom application window and icon.
+- Custom User-Agent.
+- Single-instance application support.
+- External links open in the default system browser.
+- WebView2 browser arguments configuration.
+- JavaScript interface customization.
 
-## Prerequisites
-Before you start, you need to install Node.js.
+## Technologies
 
-Link -> https://nodejs.org/
+- Rust
+- Tauri 2
+- JavaScript
+- HTML
+- WebView2
 
-## Installation, Usage & Build
+## Project Structure
+
+```text
+Corex-xorion/
+├── ressources/
+│   ├── corex-xorion.ico
+│   └── disabled
+├── src-tauri/
+│   ├── src/
+│   │   └── main.rs
+│   ├── Cargo.toml
+│   ├── build.rs
+│   └── tauri.conf.json
+├── web/
+│   └── index.html
+├── index.js
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Requirements
+
+- Windows 10 or later.
+- Rust and Cargo.
+- Node.js and npm.
+- Microsoft Edge WebView2 Runtime.
+- Tauri development prerequisites.
+
+## Development
+
+Install the dependencies:
 
 ```bash
-npm install electron
-npm start
-npm install --save-dev electron-builder
+npm install
+```
+
+Start the development environment:
+
+```bash
+npm run dev
+```
+
+## Build
+
+Build the Windows application:
+
+```bash
 npm run build
+```
+
+The NSIS installer is generated in:
+
+```text
+src-tauri/target/release/bundle/nsis/
+```
